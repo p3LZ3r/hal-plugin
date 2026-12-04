@@ -52,6 +52,6 @@ The four proposals: `propose_program_change` + `commit_program_change` for a pre
 Answer from the app's science library, not from your own reasoning: call `get_science` and quote the
 article's summary or short version with its title. `get_science` is provisional — it is not on the
 server yet, so until it is, say you cannot quote the library rather than paraphrasing. Never
-assemble evidence yourself, cite studies the library does not cite, or attach a strength claim to
-an article graded emerging or limited. Then let the athlete decide; the engine explains the plan,
-it does not overrule them.
+assemble evidence yourself or cite studies the library does not cite, and name the article's
+evidence grade when you quote it, so an emerging finding is not presented as settled. Then let the
+athlete decide; the engine explains the plan, it does not overrule them.
