@@ -10,11 +10,13 @@ on-device training engine.
 
 - Endpoint: `https://mcp.hal.fitness/mcp` (Streamable HTTP)
 - App: [hal.fitness](https://hal.fitness)
-- Contents: [`plugin.json`](plugin.json), [`mcp.json`](mcp.json),
-  [`skills/hal-training/SKILL.md`](skills/hal-training/SKILL.md)
+- Portable manifests: [`plugin.json`](plugin.json), [`mcp.json`](mcp.json)
+- Claude's own manifests: [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json),
+  [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), [`.mcp.json`](.mcp.json)
+- Skill: [`skills/hal-training/SKILL.md`](skills/hal-training/SKILL.md)
 
-The server itself is not in this repository. Nothing here is executable; a host reads the two
-JSON files and the Markdown skill.
+The server itself is not in this repository. Nothing here is executable; a host reads JSON files
+and one Markdown skill.
 
 ## Install
 
@@ -28,8 +30,14 @@ https://github.com/p3LZ3r/hal-plugin
 
 ### Claude
 
-Claude Code reads a different manifest location (`.claude-plugin/plugin.json`), so install the
-server directly and keep the skill next to it:
+Claude Code reads a different manifest location (`.claude-plugin/plugin.json`), and this
+repository ships it alongside the portable pair, so the skill and the server install together:
+
+```
+/plugin install hal-plugin --marketplace p3LZ3r/hal-plugin
+```
+
+Server only, without the skill:
 
 ```sh
 claude mcp add --transport http hal https://mcp.hal.fitness/mcp
