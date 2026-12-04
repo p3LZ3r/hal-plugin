@@ -26,11 +26,14 @@ calls the name provisional and forbids paraphrasing in its place.
 
 ### Rakazo
 
-Add the repository as a plugin source, or submit it for the marketplace:
+Rakazo reads a public GitHub repository directly; there is no package to publish:
 
 ```
 https://github.com/p3LZ3r/hal-plugin
 ```
+
+That URL is also what the marketplace submission form takes. Listing it is a separate decision
+and has not been done.
 
 ### Claude
 
