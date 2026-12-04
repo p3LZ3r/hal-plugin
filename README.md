@@ -58,8 +58,8 @@ verification token — see [Publishing](#publishing).
 grok plugin install p3LZ3r/hal-plugin --trust
 ```
 
-That installs the skill. Grok reads MCP servers from `.mcp.json`, not `mcp.json`, so add the
-server once under `/mcps` with the URL above; the OAuth sign-in is the same.
+That brings the skill and the server from `.mcp.json`. If the server does not appear after a
+reload, add it once under `/mcps` with the URL above; the OAuth sign-in is the same.
 
 ## Authentication
 
@@ -84,6 +84,11 @@ The manifests target **Agent Plugins 1.0.0**, the published release:
 Rakazo's documentation points at `1.1.0` for both URLs. Those files return HTTP 404; only 1.0.0
 is published. Both manifests therefore cite 1.0.0, which the specification requires to match
 between the two files. When 1.1.0 ships, bumping the two `$schema` strings is the whole change.
+
+Claude Code is the one host that does not read the portable layout: it looks for
+`.claude-plugin/plugin.json` and `.mcp.json`. Those three files repeat the same name, version and
+server URL and exist only for it, so a change to the server URL or the version has to be made in
+both pairs. Every other host reads the root pair.
 
 Name and description sizes follow the stricter of the two specs: the name is 1–64 characters
 and the skill description is at most 1024, which also satisfies Rakazo's 80/2000.
