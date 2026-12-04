@@ -85,9 +85,10 @@ The manifests target **Agent Plugins 1.0.0**, the published release:
 - `plugin.json` → `https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`
 - `mcp.json` → `https://agent-plugins.org/schemas/1.0.0/mcp.schema.json`
 
-Rakazo's documentation points at `1.1.0` for both URLs. Those files return HTTP 404; only 1.0.0
-is published. Both manifests therefore cite 1.0.0, which the specification requires to match
-between the two files. When 1.1.0 ships, bumping the two `$schema` strings is the whole change.
+Rakazo's documentation points at `1.1.0` for both URLs. Both return HTTP 404: 1.1.0 is a working
+draft and its schema files are not published, while 1.0.0 is the current release. Both manifests
+therefore cite 1.0.0, which the specification requires to match between the two files. When 1.1.0
+ships, bumping the two `$schema` strings is the whole change.
 
 Claude Code is the one host that does not read the portable layout: it looks for
 `.claude-plugin/plugin.json` and `.mcp.json`. Those three files repeat the same name, version and
