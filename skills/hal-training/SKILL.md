@@ -30,15 +30,16 @@ the program. Values are kilograms; convert to the athlete's unit and name the un
 
 ## Preview, then propose
 
-There is no direct write.
+There is no direct write, and nothing that says "done".
 
 1. `propose_program_change` — a dry run that writes nothing. It returns the before/after diff and
    the `programHash` it was computed against. Show the athlete that diff.
 2. Only after they agree, `commit_program_change` with that hash and the change ids they accepted.
 
-Never call a write or queue tool before its preview, and never say something changed: these tools
-queue a proposal the athlete decides on in the H.A.L. app, and it is gone once applied or
-dismissed. A refused hash means the program moved — re-run the preview, do not force it.
+Never call a write or queue tool without the preview in front of it, and never tell the athlete
+something changed: every one of them queues a proposal the athlete decides on in the H.A.L. app,
+and it is gone once applied or dismissed. Say which card is about to appear. A refused hash means
+the program moved — re-run the preview, do not force it.
 
 A change that sets a weight fixes that load and stops automatic progression for that exercise until
 the athlete switches it back to Auto Progression. Say so alongside the proposal.

@@ -18,6 +18,10 @@ on-device training engine.
 The server itself is not in this repository. Nothing here is executable; a host reads JSON files
 and one Markdown skill.
 
+The skill tells an assistant to answer "why does H.A.L. train this way" by quoting the app's
+science library through a `get_science` tool. That tool is not on the server yet, so the skill
+calls the name provisional and forbids paraphrasing in its place.
+
 ## Install
 
 ### Rakazo
