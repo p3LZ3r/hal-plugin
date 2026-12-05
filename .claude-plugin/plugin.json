@@ -1,7 +1,7 @@
 {
   "name": "hal-plugin",
   "description": "H.A.L. strength-training data for AI assistants: read the program, workouts, records and weekly volume, and propose program changes the athlete approves in the H.A.L. app.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "H.A.L.",
     "url": "https://hal.fitness"

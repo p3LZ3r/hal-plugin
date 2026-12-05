@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hal-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "H.A.L. strength-training data for AI assistants: read the program, workouts, records, weekly volume and body measurements, and propose program or measurement changes the athlete approves in the H.A.L. app.",
   "author": {
     "name": "H.A.L.",
